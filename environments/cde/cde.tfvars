@@ -1,0 +1,10 @@
+location = "East US"
+vnet_address_space = ["10.0.0.0/16"]
+frontend_subnet_address_prefix = "10.0.1.0/24"
+backend_subnet_address_prefix = "10.0.2.0/24"
+pe_subnet_address_prefix = "10.0.4.0/24"
+app_service_plan_tier = "Standard"
+sql_database_sku = "S0"
+storage_account_tier = "Standard"
+storage_account_replication_type = "LRS"
+app_service_plan_size = "S1"

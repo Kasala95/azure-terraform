@@ -1,0 +1,12 @@
+variable "location" {}
+variable "vnet_address_space" {}
+variable "frontend_subnet_address_prefix" {}
+variable "backend_subnet_address_prefix" {}
+variable "pe_subnet_address_prefix" {}
+variable "app_service_plan_tier" {}
+variable "sql_database_sku" {}
+variable "storage_account_tier" {}
+variable "storage_account_replication_type" {}
+variable "sql_server_admin_login" {}
+variable "sql_server_admin_password" {}
+variable "app_service_plan_size" {}

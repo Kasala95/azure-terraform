@@ -1,0 +1,10 @@
+location = "West US"
+vnet_address_space = ["10.1.0.0/16"]
+frontend_subnet_address_prefix = "10.1.1.0/24"
+backend_subnet_address_prefix = "10.1.2.0/24"
+pe_subnet_address_prefix = "10.1.4.0/24"
+app_service_plan_tier = "PremiumV2"
+sql_database_sku = "S1"
+storage_account_tier = "Standard"
+storage_account_replication_type = "GRS"
+app_service_plan_size = "P1V2"
